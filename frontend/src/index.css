@@ -1,0 +1,60 @@
+:root {
+  --color-cream: #F4E9D8;
+  --color-crimson: #8B1515;
+  --color-alta: #B22222;
+  --color-gold: #C1A25B;
+  --color-offblack: #2C2C2C;
+  --color-white: #FFFFFF;
+
+  --font-heading: 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  background-color: var(--color-cream);
+  color: var(--color-offblack);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  margin: 0;
+}
+
+button {
+  font-family: var(--font-body);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+.button-primary {
+  background-color: var(--color-crimson);
+  color: white;
+  border-radius: 14px;
+  padding: 16px;
+  width: 100%;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.button-primary:hover {
+  opacity: 0.9;
+}
+.button-primary:active {
+  transform: scale(0.98);
+}
